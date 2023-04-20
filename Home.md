@@ -17,5 +17,20 @@ De score die Ekko heeft gekregen is net als het punt hierboven niet optimaal. Zo
 
 
 ### First Contentful Paint (FCP)
+<img width="431" alt="image" src="https://user-images.githubusercontent.com/112857190/233356364-85fe9b1a-4e7c-4fd3-ba1e-d9bc59ca330e.png">
+
+De FCP houdt in dat als de website voor het eerst geladen wordt hoe lang het duurt voordat alles is ingeladen. Ook hier scoort Ekko niet heel goed op. Je kunt goed zien dat deze tijd overeen komt met de LCP. Dit is voor Ekko opzich een goed teken omdat waarschijnlijk de twee onderdelen met elkaar in verband staan. De oplossing die ik heb beschreven bij de LCP geldt ook voor de FCP.
+
 ### Speed Index (SI)
+<img width="416" alt="image" src="https://user-images.githubusercontent.com/112857190/233357209-b25eb7e4-ba6d-450d-8935-25e76e91e9aa.png">
+
+De algehele speed index van Ekko is 4,7 seconden.  Hier kan dus veel verbeterd worden. Wat ik wel heb gezien is dat de website van Ekko erg visueel is ingesteld en het langzaam laden van de website daar bij komt kijken. Er zijn veel grote afbeeldingen en visuele effecten die er waarschijnlijk voor zorgen dat de website zo langzaam laad.  
+
+
 ### Total Blocking Time (TBT)
+<img width="418" alt="image" src="https://user-images.githubusercontent.com/112857190/233361255-9e682d70-6cbe-4f7a-b62a-00ca6724605e.png">
+
+De total blocking time is de tijd tussen de FCP en de eerste input op een website. Hier scoort Ekko goed op met een score van 90ms. Hierdoor kan de gebruiker snel met de website interacteren. 
+
+### Samenvatting 
+Op de website van Ekko valt nog veel te halen. De pagina laad over het algemeen langzaam maar om het te fixen is denk ik weinig werk. Er zijn veel overeenkomende problemen die door een paar regels code en het optimaliseren van afbeeldingen te verhelpen zijn. 
